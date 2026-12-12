@@ -1,6 +1,6 @@
-# syntax=docker/dockerfile:1
+# syntax=docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183
 
-ARG TIMESCALE_TAG=latest-pg18
+ARG TIMESCALE_TAG=latest-pg18@sha256:4deb92527e98e7d694a5726f8a667d9ab40f04f8e38c3dc7f8c778f5cad430e9
 FROM timescale/timescaledb:${TIMESCALE_TAG} AS build
 
 USER root
